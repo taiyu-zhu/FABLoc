@@ -1,0 +1,6 @@
+numpy>=1.24,<2
+torch>=2.3
+transformers>=4.51,<5
+pandas>=2.0
+pyarrow>=14,<26
+tqdm>=4.66

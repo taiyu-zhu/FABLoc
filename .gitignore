@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# Downloaded inputs, generated features and run artifacts.
+/data/**
+!/data/whowhen/
+!/data/whowhen/splits.json
+/downloads/
+/checkpoints/
+/models/
+/outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
